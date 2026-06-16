@@ -44,17 +44,6 @@
         </div>
 
         <div class="card">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsIGOcF3mveKPMRVGMOPrE6jFx5_LF-5Q4rQEThiFghFfylVP5eDdJsEfR&s=10" alt="">
-            <div class="content">
-                <h3>Funny Calculator</h3>
-                <p>A fun and interactive calculator with unique features.</p>
-                <a href="Calculator/">
-                    <button class="play-btn">Play Now</button>
-                </a>
-            </div>
-        </div>
-
-        <div class="card">
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSluYy_kMFpy3SyYamAEIqlu-TvcDV-_-q3i48h6bckIA&s" alt="">
             <div class="content">
                 <h3>Rail Rush</h3>
@@ -76,6 +65,36 @@
             </div>
         </div>
 
+    </section>
+
+    <section class="leaderboard-section">
+        <h2>🏆 Global Leaderboards</h2>
+        <div class="leaderboard-container">
+            <div class="leaderboard-tabs">
+                <button class="tab-btn active" data-game="flappy">Flappy Bird</button>
+                <button class="tab-btn" data-game="guess">Guess the Number</button>
+                <button class="tab-btn" data-game="rail">Rail Rush</button>
+            </div>
+            <div class="leaderboard-content">
+                <div class="table-wrapper">
+                    <table class="leaderboard-table">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Player</th>
+                                <th>Score</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="leaderboard-body">
+                            <tr>
+                                <td colspan="4" class="empty-state">Loading scores...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
     </section>
 
     <footer>

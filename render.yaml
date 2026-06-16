@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: fun-world
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.0
+
+    # NOTE ON PERSISTENCE:
+    # Under Render's Free tier, the filesystem is ephemeral, meaning database scores will reset 
+    # whenever the web service restarts or redeploys.
+    # To enable persistent scores, you can attach a persistent disk (requires an upgraded plan on Render).
+    # To do this, uncomment the lines below:
+    # disk:
+    #   name: database-volume
+    #   mountPath: /data
+    #   sizeGB: 1
+    # envVars:
+    #   - key: DATABASE_PATH
+    #     value: /data/database.db
